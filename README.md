@@ -2,15 +2,9 @@
 
 <div align="center">
   
-[![GitHub](https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)](https://github.com/sanjayattelli29/Agri-Assist-models)
-[![API](https://img.shields.io/badge/API-Endpoint-green?style=for-the-badge&logo=render)](https://agri-assist-models.onrender.com/predict)
-[![Made with Love](https://img.shields.io/badge/Made%20with-Love-red?style=for-the-badge&logo=heart)](https://designwithsanjay.netlify.app/)
 
 <div align="center">
-  <a href="https://github.com/sanjayattelli29" target="_blank"><img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/></a>
-  <a href="https://www.instagram.com/editwithsanjay/" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/attelli-sanjay-kumar/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.behance.net/attellisanjay/" target="_blank"><img src="https://img.shields.io/badge/Behance-1769ff?style=for-the-badge&logo=behance&logoColor=white"/></a>
+
 </div>
 
 </div>
