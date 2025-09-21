@@ -19,7 +19,7 @@ Agri Assist is an advanced AI-powered agricultural assistant designed to revolut
 
 ## 🤖 Backend ML Architecture
 
-Our backend is powered by a sophisticated ensemble of machine learning models, hosted at [Agri-Assist-Models](https://github.com/sanjayattelli29/Agri-Assist-models) and accessible via our [Prediction API](https://agri-assist-models.onrender.com/predict).
+Our backend is powered by a sophisticated ensemble of machine learning models, hosted at [Agri-Assist-Models](https://github.com/akhandajabili/Agri-Assist-models) and accessible via our [Prediction API](https://agri-assist-models.onrender.com/predict).
 
 ### 🔬 Machine Learning Models
 
@@ -348,15 +348,6 @@ def train_models(X_train, y_train):
 
 ---
 
-<div align="center">
-
-### Connect with the Developer
-
-[<img src="https://img.shields.io/badge/Portfolio-designwithsanjay-brightgreen?style=for-the-badge&logo=safari&logoColor=white"/>](https://designwithsanjay.netlify.app/)
-
-Developed with ❤️ by [Attelli Sanjay Kumar](https://www.linkedin.com/in/attelli-sanjay-kumar/)
-
-</div>
 
 ---
 
@@ -368,8 +359,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 <div align="center">
 
-**🌍 Join the Future of Smart Agriculture!**
 
-[Get Started](https://agri-assist-models.onrender.com/predict) • [View Demo](https://github.com/sanjayattelli29/Agri-Assist-models) • [Report Bug](https://github.com/sanjayattelli29/Agri-Assist-models/issues) • [Request Feature](https://github.com/sanjayattelli29/Agri-Assist-models/issues)
-
-</div>
