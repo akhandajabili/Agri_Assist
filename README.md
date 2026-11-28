@@ -17,6 +17,12 @@ Agri Assist is an advanced AI-powered agricultural assistant designed to revolut
 
 ---
 
+### Website
+
+https://agri-assist-2.netlify.app/dashboard
+
+---
+
 ## 🤖 Backend ML Architecture
 
 Our backend is powered by a sophisticated ensemble of machine learning models, hosted at [Agri-Assist-Models](https://github.com/akhandajabili/Agri-Assist-models) and accessible via our [Prediction API](https://agri-assist-models.onrender.com/predict).
